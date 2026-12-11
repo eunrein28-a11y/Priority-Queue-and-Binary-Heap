@@ -1,16 +1,16 @@
 # course,title,days until due,estimated hours
-# Math,Problem set 7,4,1
-# English,Essay on The Great Gatsby,9,4
-# Biology,Lab report,6,2
-# History,Reading notes ch. 12,1,1
-# CS,8-puzzle project,10,8
-# Spanish,Vocab quiz study,2,1
-# Chemistry,Worksheet,7,1
-# Art,Portfolio sketches,8,1
+Math,Problem set 7,4,1
+English,Essay on The Great Gatsby,9,4
+Biology,Lab report,6,2
+History,Reading notes ch. 12,1,1
+CS,8-puzzle project,10,8
+Spanish,Vocab quiz study,2,1
+Chemistry,Worksheet,7,1
+Art,Portfolio sketches,8,1
 
-Math,WS,1,1
-CS,WS,2,1
-APUSH,AP Review,2,1
-Misc,college counseling form,7,2
-English,Membean,5,1
-Spanish,Fiesta Navidena,8,1
+# Math,WS,1,1
+# CS,WS,2,1
+# APUSH,AP Review,2,1
+# Misc,college counseling form,7,2
+# English,Membean,5,1
+# Spanish,Fiesta Navidena,8,1
